@@ -69,7 +69,7 @@ function ActionInner({ children, variant }: { children: ReactNode; variant: Vari
 }
 
 const actionBase =
-  "group inline-flex max-[440px]:w-full items-center justify-between gap-5 rounded-full py-[8px] pr-[8px] pl-5 text-[13.5px] font-medium leading-none tracking-[0.02em] transition-all duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] active:translate-y-px sm:py-[7px] sm:pr-[7px] sm:text-[13px]";
+  "group inline-flex max-[440px]:w-full items-center justify-between gap-5 rounded-full py-[8px] pr-[8px] pl-5 text-[14.5px] font-medium leading-none tracking-[0.02em] transition-all duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] active:translate-y-px sm:py-[7px] sm:pr-[7px] sm:text-[14px]";
 
 export function ActionLink({
   variant = "primary",
@@ -129,7 +129,7 @@ export function SectionHeading({
         <div
           data-reveal
           className={cn(
-            "flex items-center gap-3.5 text-[11px] font-medium tracking-[0.22em] uppercase sm:text-[10.5px] lg:text-[11px]",
+            "flex items-center gap-3.5 text-[12px] font-medium tracking-[0.2em] uppercase",
             dark ? "text-ink/55" : "text-dim",
           )}
         >
@@ -161,7 +161,7 @@ export function SectionHeading({
           <p
             data-reveal
             className={cn(
-              "max-w-[36ch] text-[14.5px] leading-[1.8] font-light sm:text-[15px] lg:text-[15.5px]",
+              "max-w-[38ch] text-[16px] leading-[1.8] font-light sm:text-[16.5px] lg:text-[17.5px]",
               dark ? "text-ink/60" : "text-muted",
             )}
           >
@@ -190,7 +190,7 @@ export function MetaRow({
   return (
     <ul
       className={cn(
-        "flex flex-wrap items-center gap-x-4 gap-y-2 text-[9.5px] font-medium tracking-[0.18em] uppercase",
+        "flex flex-wrap items-center gap-x-4 gap-y-2 text-[11px] font-medium tracking-[0.18em] uppercase sm:text-[11.5px]",
         tone === "dark" ? "text-ink/50" : "text-dim",
         className,
       )}
@@ -211,7 +211,7 @@ export function ConceptTag({ className }: { className?: string }) {
   return (
     <span
       className={cn(
-        "inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-[#0B0C0F]/85 px-2.5 py-[5px] text-[8px] font-medium tracking-[0.16em] uppercase text-soft/80 backdrop-blur-sm",
+        "inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-[#0B0C0F]/85 px-2.5 py-[5px] text-[9.5px] font-medium tracking-[0.15em] uppercase text-soft/80 backdrop-blur-sm sm:text-[10px]",
         className,
       )}
     >

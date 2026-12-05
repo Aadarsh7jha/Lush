@@ -6,11 +6,11 @@ export function HeroVisual() {
     <div className="relative" data-hero-visual>
       {/* caption above the composition */}
       <div className="mb-2.5 flex items-center justify-between gap-4 px-0.5">
-        <p className="flex items-center gap-2.5 text-[10px] font-medium tracking-[0.2em] text-muted uppercase">
+        <p className="flex items-center gap-2.5 text-[11.5px] font-medium tracking-[0.18em] text-muted uppercase">
           <span aria-hidden="true" className="size-[3px] rounded-full bg-gold" />
           Signature interfaces
         </p>
-        <p className="hidden text-[10px] tracking-[0.19em] text-muted/80 uppercase sm:block">
+        <p className="hidden text-[11.5px] tracking-[0.18em] text-muted/80 uppercase sm:block">
           Design study — 01 / 04
         </p>
       </div>
@@ -75,17 +75,17 @@ export function HeroVisual() {
           {/* mobile editorial callout + real device study */}
           <div className="relative z-30 -mt-6 flex items-end justify-between gap-3.5 sm:contents">
             <div className="flex min-w-0 flex-1 flex-col gap-1.5 pb-2 pl-0.5 sm:hidden">
-              <p className="flex items-center gap-1.5 text-[9px] font-medium tracking-[0.18em] text-gold/90 uppercase">
+              <p className="flex items-center gap-1.5 text-[10px] font-medium tracking-[0.16em] text-gold/90 uppercase">
                 <span aria-hidden="true" className="size-[3px] rounded-full bg-gold" />
                 Mobile commerce
               </p>
-              <p className="font-editorial text-[22px] leading-[1.02] font-normal text-ink">
+              <p className="font-editorial text-[23px] leading-[1.02] font-normal text-ink">
                 LUSH Storefront
               </p>
-              <p className="max-w-[20ch] text-[12px] leading-[1.55] font-light text-muted">
+              <p className="max-w-[20ch] text-[13.5px] leading-[1.55] font-light text-muted">
                 Editorial product showcase designed for effortless mobile browsing.
               </p>
-              <p className="mt-1 flex items-center gap-2 text-[9px] tracking-[0.16em] text-dim uppercase">
+              <p className="mt-1 flex items-center gap-2 text-[10px] tracking-[0.15em] text-dim uppercase">
                 <span aria-hidden="true" className="h-px w-4 bg-gold/45" />
                 iPhone study
               </p>

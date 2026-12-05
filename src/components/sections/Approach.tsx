@@ -77,7 +77,7 @@ export function Approach() {
           title={"Thoughtful Design.\nPowerful Technology."}
           description="Every detail matters. We combine design thinking, technical precision and business understanding to create digital products that work beautifully."
           aside={
-            <p className="mt-7 flex items-center gap-2.5 border-t border-line pt-4 text-[10px] font-medium tracking-[0.2em] text-dim uppercase lg:mt-8 lg:text-[10.5px]">
+            <p className="mt-7 flex items-center gap-2.5 border-t border-line pt-4 text-[11.5px] font-medium tracking-[0.18em] text-dim uppercase lg:mt-8 lg:text-[12px]">
               <span aria-hidden="true" className="h-px w-6 bg-gold/45" />
               Design thinking, precisely applied
             </p>
@@ -87,8 +87,8 @@ export function Approach() {
         <div className="mt-10 grid grid-cols-1 gap-9 sm:mt-12 sm:gap-10 lg:mt-16 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-4 lg:sticky lg:top-28 lg:self-start">
             <div data-reveal className="border-t border-ink/15 pt-5">
-              <p className="text-[10.5px] font-medium tracking-[0.22em] text-dim uppercase">Our principles</p>
-              <p className="mt-4 max-w-[24ch] font-display text-[clamp(1.65rem,2.6vw,2.05rem)] leading-[1.25] font-light tracking-[-0.01em] text-ink">
+              <p className="text-[11.5px] font-medium tracking-[0.2em] text-dim uppercase">Our principles</p>
+              <p className="mt-4 max-w-[24ch] font-display text-[clamp(1.75rem,2.7vw,2.15rem)] leading-[1.25] font-light tracking-[-0.01em] text-ink">
                 A studio built around clarity, craft and long-term thinking.
               </p>
             </div>
@@ -103,14 +103,14 @@ export function Approach() {
               {STRENGTHS.map((strength) => (
                 <li key={strength.number} data-reveal-item>
                   <div className="group grid grid-cols-[auto_1fr] gap-x-4 gap-y-2 border-b border-line py-5 transition-colors duration-400 hover:bg-[#121519] sm:gap-x-8 sm:py-6">
-                    <span className="pt-1 text-[11px] font-medium tracking-[0.18em] text-dim tabular-nums transition-colors group-hover:text-ink">
+                    <span className="pt-1 text-[12px] font-medium tracking-[0.18em] text-dim tabular-nums transition-colors group-hover:text-ink">
                       {strength.number}
                     </span>
                     <div className="grid gap-1.5 sm:grid-cols-12 sm:items-baseline sm:gap-6">
                       <h3 className="font-display text-[1.4rem] leading-snug font-normal tracking-[-0.005em] text-ink transition-transform duration-500 group-hover:translate-x-1 sm:col-span-5 sm:text-[1.45rem]">
                         {strength.title}
                       </h3>
-                      <p className="text-[14px] leading-[1.8] font-light text-muted sm:col-span-7 lg:text-[14.5px]">
+                      <p className="text-[15.5px] leading-[1.8] font-light text-muted sm:col-span-7 lg:text-[16px]">
                         {strength.description}
                       </p>
                     </div>
@@ -125,7 +125,7 @@ export function Approach() {
         <div className="mt-14 border-t border-line pt-9 lg:mt-24 lg:pt-12" data-progress-scope>
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div>
-              <p data-reveal className="text-[10.5px] font-medium tracking-[0.22em] text-dim uppercase">
+              <p data-reveal className="text-[11.5px] font-medium tracking-[0.2em] text-dim uppercase">
                 Our approach
               </p>
               <h3
@@ -135,7 +135,7 @@ export function Approach() {
                 Four stages. No shortcuts.
               </h3>
             </div>
-            <p data-reveal className="max-w-[36ch] text-[13.5px] leading-[1.8] font-light text-muted sm:text-right lg:text-[14.5px]">
+            <p data-reveal className="max-w-[36ch] text-[15px] leading-[1.8] font-light text-muted sm:text-right lg:text-[16px]">
               A clear, collaborative route from the first conversation to a product that is ready for the world.
             </p>
           </div>
@@ -170,13 +170,13 @@ export function Approach() {
                       <span className="font-display text-[clamp(1.9rem,3vw,2.35rem)] leading-none font-light tracking-[-0.02em] text-ink/30 transition-colors duration-400 group-hover:text-ink/70">
                         {stage.number}
                       </span>
-                      <span className="text-[9.5px] font-medium tracking-[0.16em] text-dim uppercase">
+                      <span className="text-[10.5px] font-medium tracking-[0.16em] text-dim uppercase">
                         Stage {index + 1} / 4
                       </span>
                     </div>
                     <h4 className="mt-3.5 font-display text-[1.45rem] leading-tight font-normal tracking-[-0.005em] text-ink sm:mt-4 sm:text-[1.5rem]">{stage.title}</h4>
-                    <p className="mt-1.5 max-w-[34ch] text-[13.5px] leading-[1.75] font-light text-muted sm:mt-2 sm:max-w-[30ch] lg:text-[14px]">{stage.description}</p>
-                    <p className="mt-2.5 text-[10px] leading-[1.6] font-medium tracking-[0.12em] text-silver uppercase transition-colors group-hover:text-muted sm:mt-4 sm:text-[9.5px]">
+                    <p className="mt-1.5 max-w-[34ch] text-[15px] leading-[1.75] font-light text-muted sm:mt-2 sm:max-w-[30ch] lg:text-[15.5px]">{stage.description}</p>
+                    <p className="mt-2.5 text-[11px] leading-[1.6] font-medium tracking-[0.12em] text-silver uppercase transition-colors group-hover:text-muted sm:mt-4">
                       {stage.note}
                     </p>
                   </div>
@@ -203,7 +203,7 @@ export function Approach() {
           </svg>
           <div className="relative grid gap-8 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-8">
-              <p className="flex items-center gap-2.5 text-[10.5px] font-medium tracking-[0.22em] text-gold/80 uppercase">
+              <p className="flex items-center gap-2.5 text-[11.5px] font-medium tracking-[0.2em] text-gold/80 uppercase">
                 <span aria-hidden="true" className="size-[3px] rounded-full bg-gold" />
                 The Lush standard
               </p>
@@ -213,11 +213,11 @@ export function Approach() {
               </p>
             </div>
             <div className="lg:col-span-4 lg:justify-self-end">
-              <p className="max-w-[32ch] text-[13.5px] leading-[1.8] font-light text-muted lg:text-[14px]">
+              <p className="max-w-[32ch] text-[15px] leading-[1.8] font-light text-muted lg:text-[15.5px]">
                 That is the benchmark we hold every website, store and application to — from the first sketch to
                 the final deployment.
               </p>
-              <p className="mt-5 flex items-center gap-2.5 text-[9.5px] font-medium tracking-[0.18em] text-dim uppercase">
+              <p className="mt-5 flex items-center gap-2.5 text-[10.5px] font-medium tracking-[0.18em] text-dim uppercase">
                 <span aria-hidden="true" className="h-px w-6 bg-gold/40" />
                 New Delhi, India
               </p>

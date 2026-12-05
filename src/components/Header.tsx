@@ -207,7 +207,7 @@ export function Header() {
                   href={item.href}
                   aria-current={isActive ? "page" : undefined}
                   className={cn(
-                    "group relative py-2 text-[13px] tracking-[-0.005em] transition-colors duration-300",
+                    "group relative py-2 text-[14px] tracking-[-0.005em] transition-colors duration-300",
                     isActive ? "text-ink" : "text-muted hover:text-ink",
                   )}
                 >
@@ -226,7 +226,7 @@ export function Header() {
 
           <div className="flex items-center gap-3 sm:gap-5">
             <span
-              className="hidden items-center gap-2 text-[10px] font-medium tracking-[0.17em] text-muted uppercase xl:flex"
+              className="hidden items-center gap-2 text-[11px] font-medium tracking-[0.16em] text-muted uppercase xl:flex"
               data-header-cta
             >
               <span aria-hidden="true" className="size-1 rounded-full bg-gold" />
@@ -236,7 +236,7 @@ export function Header() {
             <a
               href="#contact"
               data-header-cta
-              className="group inline-flex items-center gap-3 rounded-full border border-gold bg-gold py-[6px] pr-[6px] pl-[17px] text-[12px] font-medium tracking-[0.02em] text-[#0A0B0D] transition-colors duration-400 hover:border-gold-bright hover:bg-gold-bright"
+              className="group inline-flex items-center gap-3 rounded-full border border-gold bg-gold py-[6px] pr-[6px] pl-[17px] text-[13px] font-medium tracking-[0.02em] text-[#0A0B0D] transition-colors duration-400 hover:border-gold-bright hover:bg-gold-bright"
             >
               Let&rsquo;s Talk
               <span className="grid size-7 place-items-center rounded-full bg-[#0A0B0D]/10 transition-colors duration-400 group-hover:bg-[#0A0B0D] group-hover:text-gold-bright">
@@ -255,7 +255,7 @@ export function Header() {
               aria-expanded={open}
               aria-controls="mobile-navigation"
               aria-label="Open navigation menu"
-              className="group flex min-h-11 items-center gap-2 rounded-full border border-ink/15 bg-transparent px-3.5 py-2.5 text-[11px] font-medium tracking-[0.15em] text-ink uppercase transition-colors hover:border-gold/60 hover:text-gold-bright min-[375px]:gap-2.5 min-[375px]:px-4 lg:hidden"
+              className="group flex min-h-11 items-center gap-2 rounded-full border border-ink/15 bg-transparent px-3.5 py-2.5 text-[12px] font-medium tracking-[0.14em] text-ink uppercase transition-colors hover:border-gold/60 hover:text-gold-bright min-[375px]:gap-2.5 min-[375px]:px-4 lg:hidden"
             >
               <span className="flex flex-col gap-[4px]">
                 <span className="block h-px w-4 bg-ink transition-transform duration-300 group-hover:-translate-y-px" />
@@ -312,7 +312,7 @@ export function Header() {
                 className="group flex items-baseline justify-between gap-4 overflow-hidden border-b border-line/80 py-[clamp(0.5rem,2dvh,1.15rem)]"
               >
                 <span className="flex items-baseline gap-3">
-                  <span className="text-[10.5px] font-medium tracking-[0.18em] text-gold/70 tabular-nums">
+                  <span className="text-[12px] font-medium tracking-[0.18em] text-gold/70 tabular-nums">
                     0{i + 1}
                   </span>
                   <span className="font-display text-[clamp(1.85rem,min(8.8vw,6.8dvh),3.5rem)] leading-[1.04] font-light tracking-[-0.02em] text-ink transition-colors group-hover:text-gold-bright">
@@ -337,7 +337,7 @@ export function Header() {
                   event.preventDefault();
                   goTo("#contact");
                 }}
-                className="mt-3 inline-flex min-h-11 items-center gap-2 font-display text-[1.6rem] font-light tracking-[-0.01em] text-ink"
+                className="mt-3 inline-flex min-h-11 items-center gap-2 font-display text-[1.75rem] font-light tracking-[-0.01em] text-ink"
               >
                 Start a conversation
                 <ArrowUpRight className="size-4 text-gold" aria-hidden="true" />
@@ -345,15 +345,15 @@ export function Header() {
               <a
                 href="tel:+917999999477"
                 tabIndex={open ? 0 : -1}
-                className="mt-1 flex min-h-11 items-center gap-2 text-[14px] text-muted transition-colors hover:text-ink"
+                className="mt-1 flex min-h-11 items-center gap-2 text-[15.5px] text-muted transition-colors hover:text-ink"
               >
-                <Phone className="size-3.5 text-gold" aria-hidden="true" />
+                <Phone className="size-4 text-gold" aria-hidden="true" />
                 +91 79999 99477
               </a>
             </div>
             <div className="sm:text-right">
               <p className="eyebrow">Studio</p>
-              <p className="mt-3 text-[13.5px] leading-[1.7] text-muted">
+              <p className="mt-3 text-[15px] leading-[1.7] text-muted">
                 R-254, Greater Kailash-1,
                 <br />
                 New Delhi — 110048, India

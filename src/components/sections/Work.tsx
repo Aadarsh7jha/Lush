@@ -170,7 +170,7 @@ export function Work() {
           title={"Selected Work.\nDesigned to Make an Impact."}
           description="A glimpse into the digital experiences and platforms we create."
           aside={
-            <p className="mt-7 flex max-w-[34ch] items-start gap-2.5 border-t border-line pt-4 text-[11px] leading-[1.7] tracking-[0.04em] text-dim lg:mt-8 lg:text-[11px]">
+            <p className="mt-7 flex max-w-[34ch] items-start gap-2.5 border-t border-line pt-4 text-[12px] leading-[1.7] tracking-[0.04em] text-dim lg:mt-8 lg:text-[12.5px]">
               <span aria-hidden="true" className="mt-[6px] size-[3px] shrink-0 rounded-full bg-gold" />
               Projects shown are conceptual design demonstrations, not verified client engagements.
             </p>
@@ -219,12 +219,12 @@ export function Work() {
 
                   <div className="mt-4 border-b border-line pb-3.5 sm:mt-5 sm:pb-4">
                     <div className="flex items-center justify-between gap-3">
-                      <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[10.5px] font-medium tracking-[0.17em] text-dim uppercase lg:text-[11px]">
+                      <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[11.5px] font-medium tracking-[0.16em] text-dim uppercase lg:text-[12px]">
                         <span className="tabular-nums text-ink/80">{project.index}</span>
                         <span aria-hidden="true" className="h-px w-5 bg-gold/40" />
                         {project.category}
                       </p>
-                      <span className="text-[9.5px] tracking-[0.16em] text-dim/80 uppercase">Concept 0{index + 1}</span>
+                      <span className="text-[10.5px] tracking-[0.15em] text-dim/80 uppercase">Concept 0{index + 1}</span>
                     </div>
                   </div>
 
@@ -233,7 +233,7 @@ export function Work() {
                       <h3 className="font-display text-[clamp(1.75rem,3vw,2.45rem)] leading-[1.05] font-light tracking-[-0.01em] text-ink">
                         {project.title}
                       </h3>
-                      <p className="mt-2.5 max-w-[46ch] text-[14.5px] leading-[1.8] font-light text-muted lg:text-[15px]">
+                      <p className="mt-2.5 max-w-[46ch] text-[15.5px] leading-[1.8] font-light text-muted lg:text-[16.5px]">
                         {project.description}
                       </p>
                     </div>
@@ -247,7 +247,7 @@ export function Work() {
                     </button>
                   </div>
 
-                  <div className="mt-3.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[10.5px] font-medium tracking-[0.14em] uppercase sm:mt-4 sm:text-[10.5px]">
+                  <div className="mt-3.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[11.5px] font-medium tracking-[0.14em] uppercase sm:mt-4 lg:text-[12px]">
                     <span className="text-muted">{project.service}</span>
                     <a
                       href="#contact"
@@ -265,7 +265,7 @@ export function Work() {
         </div>
 
         <div className="mt-14 flex flex-col items-start justify-between gap-5 border-t border-line pt-8 sm:flex-row sm:items-center">
-          <p className="max-w-[46ch] text-[13.5px] leading-[1.75] text-muted lg:text-[14px]">
+          <p className="max-w-[46ch] text-[15px] leading-[1.75] text-muted lg:text-[15.5px]">
             Every project is designed from first principles.{" "}
             <span className="text-soft">Your business deserves the same attention.</span>
           </p>
@@ -299,7 +299,7 @@ export function Work() {
           >
             <div className="flex shrink-0 items-center justify-between gap-4 border-b border-line px-4 py-3.5 sm:px-7 sm:py-4">
               <div data-dialog-rise>
-                <p className="text-[10px] font-medium tracking-[0.18em] text-muted uppercase">
+                <p className="text-[11px] font-medium tracking-[0.17em] text-muted uppercase">
                   {active.category} <span className="mx-2 text-silver">/</span> Conceptual study
                 </p>
                 <h3
@@ -329,10 +329,10 @@ export function Work() {
               <div className="grid gap-6 px-4 py-5 sm:grid-cols-12 sm:px-7 sm:py-7">
                 <div className="sm:col-span-7" data-dialog-rise>
                   <h4 className="text-[10px] font-medium tracking-[0.18em] text-muted uppercase">The thinking</h4>
-                  <p className="mt-3 text-[14.5px] leading-[1.8] font-light text-soft/85 sm:text-[15px]">{active.detail}</p>
+                  <p className="mt-3 text-[15.5px] leading-[1.8] font-light text-soft/85 sm:text-[16px]">{active.detail}</p>
                 </div>
                 <div className="sm:col-span-5 sm:border-l sm:border-line sm:pl-6" data-dialog-rise>
-                  <dl className="grid gap-4 text-[12.5px]">
+                  <dl className="grid gap-4 text-[13.5px]">
                     <div className="flex items-start justify-between gap-4 border-b border-line pb-3">
                       <dt className="text-muted">Discipline</dt>
                       <dd className="text-right font-medium text-ink">{active.service}</dd>
@@ -352,7 +352,7 @@ export function Work() {
                       requestService(active.formValue);
                       closeProject();
                     }}
-                    className="mt-5 inline-flex min-h-11 items-center gap-2 text-[11px] font-medium tracking-[0.16em] text-gold uppercase transition-colors hover:text-gold-bright sm:min-h-0"
+                    className="mt-5 inline-flex min-h-11 items-center gap-2 text-[12px] font-medium tracking-[0.15em] text-gold uppercase transition-colors hover:text-gold-bright sm:min-h-0"
                   >
                     Discuss a project like this
                     <ArrowUpRight className="size-3.5" aria-hidden="true" />

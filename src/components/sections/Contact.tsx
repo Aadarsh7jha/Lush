@@ -300,14 +300,14 @@ export function Contact() {
                 href={CONTACT.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-ink/15 bg-transparent px-4 py-2 text-[10px] font-medium tracking-[0.15em] text-soft uppercase transition-colors hover:border-gold/60 hover:text-gold-bright sm:min-h-10 sm:px-3.5 sm:text-[9.5px]"
+                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-ink/15 bg-transparent px-4 py-2 text-[11px] font-medium tracking-[0.15em] text-soft uppercase transition-colors hover:border-gold/60 hover:text-gold-bright sm:min-h-10 sm:px-3.5 sm:text-[10.5px]"
               >
                 <MessageCircle className="size-3.5" aria-hidden="true" />
                 WhatsApp
               </a>
               <a
                 href={CONTACT.phoneHref}
-                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-ink/15 bg-transparent px-4 py-2 text-[10px] font-medium tracking-[0.15em] text-soft uppercase transition-colors hover:border-gold/60 hover:text-gold-bright sm:min-h-10 sm:px-3.5 sm:text-[9.5px]"
+                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-ink/15 bg-transparent px-4 py-2 text-[11px] font-medium tracking-[0.15em] text-soft uppercase transition-colors hover:border-gold/60 hover:text-gold-bright sm:min-h-10 sm:px-3.5 sm:text-[10.5px]"
               >
                 <Phone className="size-3.5" aria-hidden="true" />
                 Call the studio
@@ -318,7 +318,7 @@ export function Contact() {
 
         {/* Pricing */}
         <div className="mt-9 sm:mt-12 lg:mt-16">
-          <div className="hidden grid-cols-12 gap-6 border-b border-line pb-3 text-[9.5px] font-medium tracking-[0.22em] text-dim uppercase lg:grid">
+          <div className="hidden grid-cols-12 gap-6 border-b border-line pb-3 text-[10.5px] font-medium tracking-[0.2em] text-dim uppercase lg:grid">
             <span className="col-span-4">Plan / Investment</span>
             <span className="col-span-5">What&rsquo;s included</span>
             <span className="col-span-3 text-right">Start here</span>
@@ -343,11 +343,11 @@ export function Contact() {
 
                 <div className="lg:col-span-4">
                   <div className="flex items-center justify-between gap-3 lg:justify-start">
-                    <span className="text-[10.5px] font-medium tracking-[0.18em] text-dim tabular-nums">
+                    <span className="text-[11.5px] font-medium tracking-[0.18em] text-dim tabular-nums">
                       {plan.number}
                     </span>
                     {plan.tag ? (
-                      <span className="inline-flex items-center gap-1.5 rounded-full border border-gold/30 bg-gold/[0.07] px-2.5 py-[3px] text-[9px] font-medium tracking-[0.15em] text-gold uppercase">
+                      <span className="inline-flex items-center gap-1.5 rounded-full border border-gold/30 bg-gold/[0.07] px-2.5 py-[3px] text-[10px] font-medium tracking-[0.14em] text-gold uppercase">
                         <span aria-hidden="true" className="size-1 rounded-full bg-gold" />
                         {plan.tag}
                       </span>
@@ -363,17 +363,17 @@ export function Contact() {
                     )}>
                       {plan.price}
                     </p>
-                    <p className="text-[10px] font-medium tracking-[0.16em] text-dim/85 uppercase sm:text-[9.5px]">{plan.priceNote}</p>
+                    <p className="text-[11px] font-medium tracking-[0.15em] text-dim/85 uppercase sm:text-[10.5px]">{plan.priceNote}</p>
                   </div>
                 </div>
 
                 <div className="lg:col-span-5 lg:pt-1">
                   <ul className="grid gap-2.5 sm:gap-2.5">
                     {plan.features.map((feature) => (
-                      <li key={feature} className="flex items-start gap-2.5 text-[13.5px] leading-[1.7] font-light text-muted lg:text-[14px]">
+                      <li key={feature} className="flex items-start gap-2.5 text-[15px] leading-[1.7] font-light text-muted lg:text-[15.5px]">
                         <Check
                           className={cn(
-                            "mt-[4px] size-3.5 shrink-0",
+                            "mt-[5px] size-3.5 shrink-0",
                             plan.featured ? "text-gold" : "text-dim/70",
                           )}
                           strokeWidth={2}
@@ -390,7 +390,7 @@ export function Contact() {
                     type="button"
                     onClick={() => applyPreset(plan.formValue)}
                     className={cn(
-                      "group/cta inline-flex min-h-11 w-full items-center justify-between gap-4 rounded-full py-[8px] pr-[8px] pl-5 text-[13px] font-medium transition-all duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] sm:text-[12.5px] lg:w-auto lg:min-w-[196px]",
+                      "group/cta inline-flex min-h-11 w-full items-center justify-between gap-4 rounded-full py-[8px] pr-[8px] pl-5 text-[14px] font-medium transition-all duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] sm:text-[13.5px] lg:w-auto lg:min-w-[206px]",
                       plan.featured
                         ? "bg-gold text-[#0A0B0D] hover:bg-gold-bright"
                         : "border border-ink/18 text-soft hover:border-gold/60 hover:text-gold-bright",
@@ -414,7 +414,7 @@ export function Contact() {
             ))}
           </div>
 
-          <div className="mt-4 flex flex-col gap-2 text-[11.5px] leading-[1.7] text-dim sm:flex-row sm:items-center sm:justify-between lg:text-[12px]">
+          <div className="mt-4 flex flex-col gap-2 text-[12.5px] leading-[1.7] text-dim sm:flex-row sm:items-center sm:justify-between lg:text-[13px]">
             <p>Choose a starting point — every plan is shaped around your actual scope.</p>
             <p className="flex items-center gap-2 font-medium tracking-[0.1em] uppercase">
               <span aria-hidden="true" className="h-px w-5 bg-gold/40" />
@@ -429,7 +429,7 @@ export function Contact() {
           className="mt-16 grid scroll-mt-28 grid-cols-1 gap-10 border-t border-line pt-12 lg:mt-24 lg:grid-cols-12 lg:gap-8 lg:pt-14"
         >
           <div className="lg:col-span-5">
-            <p data-reveal className="text-[10.5px] font-medium tracking-[0.22em] text-dim uppercase">
+            <p data-reveal className="text-[11.5px] font-medium tracking-[0.2em] text-dim uppercase">
               Speak with the studio
             </p>
             <h3
@@ -438,7 +438,7 @@ export function Contact() {
             >
               A good project starts with a clear conversation.
             </h3>
-            <p data-reveal className="mt-4 max-w-[38ch] text-[14px] leading-[1.8] font-light text-muted lg:text-[15px]">
+            <p data-reveal className="mt-4 max-w-[38ch] text-[15.5px] leading-[1.8] font-light text-muted lg:text-[16.5px]">
               Tell us about the business, the goal and the timeline. We&rsquo;ll come back with a considered
               recommendation — not a sales pitch.
             </p>
@@ -456,10 +456,10 @@ export function Contact() {
                     <MessageCircle className="size-4" aria-hidden="true" />
                   </span>
                   <span>
-                    <span className="block text-[9.5px] font-medium tracking-[0.2em] text-dim uppercase">
+                    <span className="block text-[10.5px] font-medium tracking-[0.18em] text-dim uppercase">
                       WhatsApp
                     </span>
-                    <span className="mt-1 block text-[14.5px] font-medium tracking-[-0.005em] text-ink">
+                    <span className="mt-1 block text-[15.5px] font-medium tracking-[-0.005em] text-ink">
                       {CONTACT.phoneDisplay}
                     </span>
                   </span>
@@ -480,8 +480,8 @@ export function Contact() {
                     <Phone className="size-4" aria-hidden="true" />
                   </span>
                   <span>
-                    <span className="block text-[9.5px] font-medium tracking-[0.2em] text-dim uppercase">Call</span>
-                    <span className="mt-1 block text-[14.5px] font-medium tracking-[-0.005em] text-ink">
+                    <span className="block text-[10.5px] font-medium tracking-[0.18em] text-dim uppercase">Call</span>
+                    <span className="mt-1 block text-[15.5px] font-medium tracking-[-0.005em] text-ink">
                       {CONTACT.phoneDisplay}
                     </span>
                   </span>
@@ -504,10 +504,10 @@ export function Contact() {
                     <MapPin className="size-4" aria-hidden="true" />
                   </span>
                   <span>
-                    <span className="block text-[9.5px] font-medium tracking-[0.2em] text-dim uppercase">
+                    <span className="block text-[10.5px] font-medium tracking-[0.18em] text-dim uppercase">
                       Studio
                     </span>
-                    <span className="mt-1 block max-w-[30ch] text-[13.5px] leading-[1.7] text-soft/85">
+                    <span className="mt-1 block max-w-[30ch] text-[14.5px] leading-[1.7] text-soft/85">
                       {CONTACT.addressLine1},
                       <br />
                       {CONTACT.addressLine2}
@@ -525,13 +525,13 @@ export function Contact() {
               <div className="grid-field absolute inset-0 opacity-60" />
               <div className="relative flex items-center justify-between gap-4">
                 <div>
-                  <p className="text-[9.5px] font-medium tracking-[0.16em] text-muted uppercase">Find us</p>
-                  <p className="mt-1.5 font-display text-[1.2rem] font-normal text-ink">Greater Kailash-1, New Delhi</p>
+                  <p className="text-[10.5px] font-medium tracking-[0.16em] text-muted uppercase">Find us</p>
+                  <p className="mt-1.5 font-display text-[1.3rem] font-normal text-ink">Greater Kailash-1, New Delhi</p>
                   <a
                     href={CONTACT.mapsHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-1 inline-flex min-h-10 items-center gap-1.5 text-[10px] font-medium tracking-[0.15em] text-gold uppercase transition-colors hover:text-gold-bright"
+                    className="mt-1 inline-flex min-h-10 items-center gap-1.5 text-[11px] font-medium tracking-[0.15em] text-gold uppercase transition-colors hover:text-gold-bright"
                   >
                     Open in Google Maps
                     <ArrowUpRight className="size-3" aria-hidden="true" />
@@ -552,7 +552,7 @@ export function Contact() {
             >
               <div className="flex items-start justify-between gap-4 border-b border-line px-4 py-4 sm:px-7 sm:py-5">
                 <div>
-                  <p className="text-[9.5px] font-medium tracking-[0.22em] text-dim uppercase">
+                  <p className="text-[10.5px] font-medium tracking-[0.2em] text-dim uppercase">
                     Project enquiry
                   </p>
                   <h3 className="mt-2 font-display text-[clamp(1.65rem,2.8vw,2rem)] leading-tight font-light tracking-[-0.015em] text-ink">
@@ -560,7 +560,7 @@ export function Contact() {
                   </h3>
                 </div>
                 <span
-                  className="hidden shrink-0 items-center gap-1.5 rounded-full border border-line bg-transparent px-2.5 py-1 text-[9px] font-medium tracking-[0.14em] text-dim uppercase sm:flex"
+                  className="hidden shrink-0 items-center gap-1.5 rounded-full border border-line bg-transparent px-2.5 py-1 text-[10px] font-medium tracking-[0.14em] text-dim uppercase sm:flex"
                   aria-hidden="true"
                 >
                   <ShieldCheck className="size-3 text-gold" />
@@ -569,7 +569,7 @@ export function Contact() {
               </div>
 
               <form onSubmit={onSubmit} noValidate className="px-4 py-5 sm:px-7 sm:py-7">
-                <p className="mb-5 text-[11.5px] leading-relaxed text-dim">
+                <p className="mb-5 text-[12.5px] leading-relaxed text-dim">
                   Fields marked <span className="text-gold">*</span> are required.
                 </p>
 
@@ -617,7 +617,7 @@ export function Contact() {
 
                 <div className="grid gap-x-4 gap-y-4 sm:grid-cols-2">
                   <div>
-                    <label htmlFor="name" className="mb-1.5 block text-[10.5px] font-medium tracking-[0.15em] text-soft/75 uppercase sm:text-[10px]">
+                    <label htmlFor="name" className="mb-1.5 block text-[11.5px] font-medium tracking-[0.14em] text-soft/75 uppercase sm:text-[11px]">
                       Full Name <span className="text-gold">*</span>
                     </label>
                     <input
@@ -639,7 +639,7 @@ export function Contact() {
                   </div>
 
                   <div>
-                    <label htmlFor="email" className="mb-1.5 block text-[10.5px] font-medium tracking-[0.15em] text-soft/75 uppercase sm:text-[10px]">
+                    <label htmlFor="email" className="mb-1.5 block text-[11.5px] font-medium tracking-[0.14em] text-soft/75 uppercase sm:text-[11px]">
                       Email Address <span className="text-gold">*</span>
                     </label>
                     <input
@@ -661,7 +661,7 @@ export function Contact() {
                   </div>
 
                   <div>
-                    <label htmlFor="phone" className="mb-1.5 block text-[10.5px] font-medium tracking-[0.15em] text-soft/75 uppercase sm:text-[10px]">
+                    <label htmlFor="phone" className="mb-1.5 block text-[11.5px] font-medium tracking-[0.14em] text-soft/75 uppercase sm:text-[11px]">
                       Phone Number <span className="text-gold">*</span>
                     </label>
                     <input
@@ -683,7 +683,7 @@ export function Contact() {
                   </div>
 
                   <div>
-                    <label htmlFor="service" className="mb-1.5 block text-[10.5px] font-medium tracking-[0.15em] text-soft/75 uppercase sm:text-[10px]">
+                    <label htmlFor="service" className="mb-1.5 block text-[11.5px] font-medium tracking-[0.14em] text-soft/75 uppercase sm:text-[11px]">
                       Service Required <span className="text-gold">*</span>
                     </label>
                     <select
@@ -713,7 +713,7 @@ export function Contact() {
                   </div>
 
                   <div className="sm:col-span-2">
-                    <label htmlFor="message" className="mb-1.5 block text-[10.5px] font-medium tracking-[0.15em] text-soft/75 uppercase sm:text-[10px]">
+                    <label htmlFor="message" className="mb-1.5 block text-[11.5px] font-medium tracking-[0.14em] text-soft/75 uppercase sm:text-[11px]">
                       Project Details <span className="text-gold">*</span>
                     </label>
                     <textarea
@@ -732,7 +732,7 @@ export function Contact() {
                     {showError("message") ? (
                       <FieldError id="message-error" message={showError("message")} />
                     ) : (
-                      <p id="message-hint" className="mt-1.5 text-[11.5px] text-dim">
+                      <p id="message-hint" className="mt-1.5 text-[12.5px] text-dim">
                         A few sentences is plenty to get started.
                       </p>
                     )}
@@ -755,7 +755,7 @@ export function Contact() {
                 </div>
 
                 <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-                  <p className="flex items-center gap-2 text-[10.5px] leading-[1.6] tracking-[0.03em] text-dim sm:text-[10px]">
+                  <p className="flex items-center gap-2 text-[11.5px] leading-[1.6] tracking-[0.02em] text-dim sm:text-[11px]">
                     <ShieldCheck className="size-3.5 shrink-0 text-gold/80" aria-hidden="true" />
                     Your details are sent securely and used only to respond.
                   </p>
@@ -763,7 +763,7 @@ export function Contact() {
                     type="submit"
                     disabled={status === "submitting"}
                     className={cn(
-                      "group inline-flex min-h-12 w-full shrink-0 items-center justify-between gap-4 rounded-full py-[8px] pr-[8px] pl-5 text-[13.5px] font-medium transition-all duration-400 sm:min-h-0 sm:w-auto sm:text-[12.5px]",
+                      "group inline-flex min-h-12 w-full shrink-0 items-center justify-between gap-4 rounded-full py-[8px] pr-[8px] pl-5 text-[14.5px] font-medium transition-all duration-400 sm:min-h-0 sm:w-auto sm:text-[14px]",
                       status === "submitting"
                         ? "cursor-wait bg-gold/60 text-[#0A0B0D]"
                         : "bg-gold text-[#0A0B0D] hover:bg-gold-bright",
@@ -795,15 +795,15 @@ export function Contact() {
                 </p>
 
                 {!accessKey ? (
-                  <p className="mt-4 flex items-start gap-2 rounded-[3px] border border-line bg-black/20 px-3 py-2.5 text-[11px] leading-relaxed text-dim">
+                  <p className="mt-4 flex items-start gap-2 rounded-[3px] border border-line bg-black/20 px-3 py-2.5 text-[12px] leading-relaxed text-dim">
                     <ShieldCheck className="mt-[2px] size-3.5 shrink-0 text-gold/80" aria-hidden="true" />
                     <span>
                       Form delivery is not connected yet. Add{" "}
-                      <code className="break-all rounded border border-line bg-[#14171C] px-1 py-[1px] font-mono text-[10px] text-gold/90">
+                      <code className="break-all rounded border border-line bg-[#14171C] px-1 py-[1px] font-mono text-[11px] text-gold/90">
                         NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY
                       </code>{" "}
                       to{" "}
-                      <code className="rounded border border-line bg-[#14171C] px-1 py-[1px] font-mono text-[10px] text-gold/90">
+                      <code className="rounded border border-line bg-[#14171C] px-1 py-[1px] font-mono text-[11px] text-gold/90">
                         .env.local
                       </code>{" "}
                       and rebuild to receive enquiries by email.
@@ -813,7 +813,7 @@ export function Contact() {
               </form>
             </div>
 
-            <div className="mt-4 flex flex-col gap-1 text-[11.5px] text-dim sm:flex-row sm:items-center sm:justify-between sm:gap-2 lg:text-[12px]">
+            <div className="mt-4 flex flex-col gap-1 text-[12.5px] text-dim sm:flex-row sm:items-center sm:justify-between sm:gap-2 lg:text-[13px]">
               <button
                 type="button"
                 onClick={() =>
