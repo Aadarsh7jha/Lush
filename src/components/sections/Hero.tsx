@@ -165,17 +165,17 @@ export function Hero() {
             ambitious businesses grow.
           </p>
 
-          <div className="grid grid-cols-1 gap-3 min-[441px]:grid-cols-2 sm:gap-3 lg:col-span-4 lg:grid-cols-1 xl:col-span-5 xl:grid-cols-2">
-            <span data-hero-cta className="w-full">
-              <Magnetic className="block w-full" strength={4}>
-                <ActionLink href="#contact" variant="primary" className="w-full whitespace-nowrap">
+          <div className="flex flex-col gap-3 min-[441px]:flex-row min-[441px]:flex-wrap min-[441px]:items-center lg:col-span-4 xl:col-span-5">
+            <span data-hero-cta className="max-[440px]:w-full">
+              <Magnetic className="max-[440px]:block max-[440px]:w-full" strength={4}>
+                <ActionLink href="#contact" variant="primary" className="whitespace-nowrap">
                   Start Your Project
                 </ActionLink>
               </Magnetic>
             </span>
-            <span data-hero-cta className="w-full">
-              <Magnetic className="block w-full" strength={4}>
-                <ActionLink href="#work" variant="secondary" className="w-full whitespace-nowrap">
+            <span data-hero-cta className="max-[440px]:w-full">
+              <Magnetic className="max-[440px]:block max-[440px]:w-full" strength={4}>
+                <ActionLink href="#work" variant="secondary" className="whitespace-nowrap">
                   Explore Our Work
                 </ActionLink>
               </Magnetic>
