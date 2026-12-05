@@ -1,0 +1,349 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-cormorant), "Iowan Old Style", Georgia, serif;
+  --font-editorial: var(--font-cormorant), "Iowan Old Style", Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@theme {
+  /* Foundation */
+  --color-paper: #08090b;
+  --color-mist: #0c0e11;
+  --color-carbon: #101216;
+  --color-graphite: #171a20;
+  --color-elevated: #1d2026;
+  --color-void: #070809;
+
+  /* Text */
+  --color-ink: #f5f1e8;
+  --color-soft: #e8e3d9;
+  --color-muted: #9a9da4;
+  --color-dim: #7f838b;
+
+  /* Signature gold */
+  --color-gold: #d8b875;
+  --color-gold-soft: #c6a96c;
+  --color-gold-antique: #a88950;
+  --color-gold-bright: #e8ca89;
+  --color-bronze: #292116;
+
+  /* Supporting */
+  --color-line: #29251e;
+  --color-silver: #777b83;
+  --color-deep: #171a20;
+  --color-fog: #101216;
+
+  /* Legacy aliases re-pointed to the new identity */
+  --color-sapphire: #d8b875;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 6.5rem;
+    -webkit-text-size-adjust: 100%;
+    color-scheme: dark;
+  }
+
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: #c6a96c #08090b;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #08090b;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #a88950 0%, #d8b875 55%, #c6a96c 100%);
+    border: 3px solid #08090b;
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #e8ca89;
+  }
+
+  ::-webkit-scrollbar-corner {
+    background: #08090b;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: #d8b875;
+    color: #08090b;
+  }
+
+  :focus-visible {
+    outline: 1px solid var(--color-gold);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  img {
+    display: block;
+  }
+
+  /* Native pointer is replaced by the custom gold cursor on precise devices only */
+  @media (hover: hover) and (pointer: fine) {
+    html.lush-custom-cursor,
+    html.lush-custom-cursor body,
+    html.lush-custom-cursor a,
+    html.lush-custom-cursor button,
+    html.lush-custom-cursor label,
+    html.lush-custom-cursor summary {
+      cursor: none;
+    }
+
+    html.lush-custom-cursor input,
+    html.lush-custom-cursor textarea,
+    html.lush-custom-cursor select {
+      cursor: text;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .shell {
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 640px) {
+    .shell {
+      padding-inline: 2rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .shell {
+      padding-inline: 3rem;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .shell {
+      padding-inline: 4rem;
+    }
+  }
+
+  .eyebrow {
+    font-size: 0.6875rem;
+    line-height: 1;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+
+  /* Fine architectural grid — gold hairlines on obsidian */
+  .grid-field {
+    background-image:
+      linear-gradient(to right, rgba(216, 184, 117, 0.075) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(216, 184, 117, 0.075) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .dot-field {
+    background-image: radial-gradient(rgba(216, 184, 117, 0.2) 0.7px, transparent 0.7px);
+    background-size: 18px 18px;
+  }
+
+  .noise::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.045;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .hairline {
+    height: 1px;
+    width: 100%;
+    background: var(--color-line);
+  }
+
+  /* Champagne hairline that fades — used sparingly as brand detail */
+  .gold-rule {
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(90deg, rgba(216, 184, 117, 0.7), rgba(216, 184, 117, 0.12) 45%, transparent);
+  }
+
+  .field {
+    width: 100%;
+    min-height: 46px;
+    border: 1px solid var(--color-line);
+    background: #14171c;
+    padding: 0.85rem 0.95rem;
+    font-size: 1rem;
+    color: var(--color-ink);
+    border-radius: 4px;
+    transition:
+      border-color 0.25s ease,
+      box-shadow 0.25s ease,
+      background-color 0.25s ease;
+  }
+
+  @media (min-width: 640px) {
+    .field {
+      min-height: 44px;
+      font-size: 0.875rem;
+    }
+  }
+
+  .field::placeholder {
+    color: #6e727a;
+  }
+
+  .field:hover {
+    border-color: #3a3427;
+  }
+
+  .field:focus {
+    outline: none;
+    border-color: rgba(216, 184, 117, 0.7);
+    box-shadow: 0 0 0 3px rgba(216, 184, 117, 0.1);
+    background: #161a1f;
+  }
+
+  .field[aria-invalid="true"] {
+    border-color: #8e5a52;
+    background: #191413;
+  }
+
+  .field option {
+    background: #14171c;
+    color: #f5f1e8;
+  }
+
+  .link-line {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .link-line::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    height: 1px;
+    width: 100%;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .link-line:hover::after,
+  .link-line:focus-visible::after {
+    transform: scaleX(1);
+  }
+
+  .mock-shadow {
+    box-shadow:
+      0 1px 0 rgba(245, 241, 232, 0.05),
+      0 40px 70px -30px rgba(0, 0, 0, 0.85),
+      0 8px 24px -12px rgba(0, 0, 0, 0.6);
+  }
+
+  .panel {
+    background: linear-gradient(160deg, #1a1d23 0%, #12151a 60%, #0e1014 100%);
+    border: 1px solid var(--color-line);
+  }
+
+  .gold-text {
+    background: linear-gradient(92deg, #e8ca89 0%, #d8b875 42%, #a88950 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .scroll-cue {
+    animation: cue 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+  }
+
+  @keyframes cue {
+    0% {
+      transform: translateY(-60%);
+      opacity: 0;
+    }
+    25% {
+      opacity: 1;
+    }
+    75% {
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(240%);
+      opacity: 0;
+    }
+  }
+
+  .marquee-track {
+    animation: marquee 34s linear infinite;
+  }
+
+  @keyframes marquee {
+    from {
+      transform: translate3d(0, 0, 0);
+    }
+    to {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  .draw-ring {
+    stroke-dasharray: 4 7;
+    animation: spin 60s linear infinite;
+    transform-origin: center;
+  }
+
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
