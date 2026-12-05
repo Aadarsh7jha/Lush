@@ -108,7 +108,7 @@ export function Hero() {
 
       <div className="shell relative z-10">
         {/* editorial meta line */}
-        <div className="flex items-center justify-between gap-4 border-b border-line pb-3.5 text-[9px] font-medium tracking-[0.2em] text-dim uppercase sm:pb-4 sm:text-[9.5px]">
+        <div className="flex items-center justify-between gap-4 border-b border-line pb-3.5 text-[10.5px] font-medium tracking-[0.18em] text-dim uppercase sm:pb-4 sm:text-[10.5px]">
           <p data-hero-eyebrow className="flex items-center gap-2.5">
             <span aria-hidden="true" className="size-[3px] rounded-full bg-gold" />
             Digital studio
@@ -127,7 +127,7 @@ export function Hero() {
         <div className="pt-7 sm:pt-10 lg:pt-14">
           <p
             data-hero-eyebrow
-            className="flex flex-wrap items-center gap-x-3 gap-y-2 text-[9px] font-medium tracking-[0.22em] text-dim uppercase"
+            className="flex flex-wrap items-center gap-x-3 gap-y-2 text-[10.5px] font-medium tracking-[0.2em] text-dim uppercase sm:text-[10.5px]"
           >
             <span>Lush Software Development</span>
             <span aria-hidden="true" className="h-px w-7 bg-gold/40" />
@@ -137,7 +137,7 @@ export function Hero() {
           <h1
             id="hero-title"
             aria-label="Digital Experiences. Built to move Businesses Forward."
-            className="mt-5 font-display text-[clamp(2.6rem,7.6vw,7rem)] leading-[0.9] font-light tracking-[-0.025em] text-ink sm:mt-7 lg:mt-8"
+            className="mt-5 font-display text-[clamp(2.35rem,9.2vw,2.9rem)] leading-[0.92] font-light tracking-[-0.025em] text-ink sm:mt-7 sm:text-[clamp(3rem,7.6vw,7rem)] sm:leading-[0.9] lg:mt-8"
           >
             <span className="block" aria-hidden="true">
               <RevealWords text="Digital Experiences." />
@@ -159,23 +159,23 @@ export function Hero() {
         <div className="mt-8 grid grid-cols-1 gap-x-8 gap-y-8 border-t border-line pt-7 sm:mt-9 lg:grid-cols-12 lg:items-start lg:pt-8">
           <p
             data-hero-support
-            className="max-w-[42ch] text-[13.5px] leading-[1.85] font-light text-muted sm:text-[14px] lg:col-span-5"
+            className="max-w-[44ch] text-[15px] leading-[1.8] font-light text-muted sm:text-[15.5px] lg:col-span-5 lg:text-[16px] xl:col-span-4"
           >
             We design and develop exceptional websites, e-commerce platforms and mobile applications that help
             ambitious businesses grow.
           </p>
 
-          <div className="grid grid-cols-1 gap-2.5 min-[420px]:grid-cols-2 sm:gap-3 lg:col-span-4">
-            <span data-hero-cta className="[&>a]:w-full">
-              <Magnetic className="[&>a]:w-full" strength={4}>
-                <ActionLink href="#contact" variant="primary">
+          <div className="grid grid-cols-1 gap-3 min-[441px]:grid-cols-2 sm:gap-3 lg:col-span-4 lg:grid-cols-1 xl:col-span-5 xl:grid-cols-2">
+            <span data-hero-cta className="w-full">
+              <Magnetic className="block w-full" strength={4}>
+                <ActionLink href="#contact" variant="primary" className="w-full whitespace-nowrap">
                   Start Your Project
                 </ActionLink>
               </Magnetic>
             </span>
-            <span data-hero-cta className="[&>a]:w-full">
-              <Magnetic className="[&>a]:w-full" strength={4}>
-                <ActionLink href="#work" variant="secondary">
+            <span data-hero-cta className="w-full">
+              <Magnetic className="block w-full" strength={4}>
+                <ActionLink href="#work" variant="secondary" className="w-full whitespace-nowrap">
                   Explore Our Work
                 </ActionLink>
               </Magnetic>
@@ -183,7 +183,7 @@ export function Hero() {
           </div>
 
           <div className="flex items-center justify-between gap-5 lg:col-span-3 lg:justify-self-end">
-            <p data-hero-meta className="hidden text-right leading-[1.6] text-[10px] tracking-[0.02em] text-muted lg:block">
+            <p data-hero-meta className="hidden text-right leading-[1.6] text-[11px] tracking-[0.02em] text-muted lg:block">
               Design-led.
               <br />
               Engineering-first.
@@ -191,7 +191,7 @@ export function Hero() {
             <a
               data-hero-scroll
               href="#services"
-              className="group flex min-h-11 items-center gap-3 text-[9.5px] font-medium tracking-[0.18em] text-muted uppercase transition-colors hover:text-ink"
+              className="group flex min-h-11 items-center gap-3 text-[10.5px] font-medium tracking-[0.18em] text-muted uppercase transition-colors hover:text-ink"
               aria-label="Scroll to services"
             >
               <span className="flex flex-col items-center gap-2">
@@ -213,7 +213,7 @@ export function Hero() {
           <HeroVisual />
         </div>
 
-        <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4 pb-2 text-[8.5px] font-medium tracking-[0.17em] text-muted uppercase sm:text-[9px]">
+        <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-line pt-4 pb-2 text-[10px] font-medium tracking-[0.16em] text-muted uppercase sm:text-[10px]">
           <p className="flex items-center gap-2.5">
             <span aria-hidden="true" className="h-px w-6 bg-gold/50" />
             Considered design, engineered detail

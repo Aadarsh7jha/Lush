@@ -44,6 +44,7 @@
     scroll-padding-top: 6.5rem;
     -webkit-text-size-adjust: 100%;
     color-scheme: dark;
+    overflow-x: clip;
   }
 
   html {
@@ -146,7 +147,7 @@
     width: 100%;
     max-width: 1440px;
     margin-inline: auto;
-    padding-inline: 1.25rem;
+    padding-inline: clamp(1rem, 4vw, 1.5rem);
   }
 
   @media (min-width: 640px) {

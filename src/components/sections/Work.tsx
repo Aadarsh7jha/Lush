@@ -170,8 +170,8 @@ export function Work() {
           title={"Selected Work.\nDesigned to Make an Impact."}
           description="A glimpse into the digital experiences and platforms we create."
           aside={
-            <p className="mt-7 flex max-w-[32ch] items-start gap-2.5 border-t border-line pt-4 text-[9.5px] leading-[1.7] tracking-[0.05em] text-dim lg:mt-8">
-              <span aria-hidden="true" className="mt-[5px] size-[3px] shrink-0 rounded-full bg-gold" />
+            <p className="mt-7 flex max-w-[34ch] items-start gap-2.5 border-t border-line pt-4 text-[11px] leading-[1.7] tracking-[0.04em] text-dim lg:mt-8 lg:text-[11px]">
+              <span aria-hidden="true" className="mt-[6px] size-[3px] shrink-0 rounded-full bg-gold" />
               Projects shown are conceptual design demonstrations, not verified client engagements.
             </p>
           }
@@ -219,21 +219,21 @@ export function Work() {
 
                   <div className="mt-4 border-b border-line pb-3.5 sm:mt-5 sm:pb-4">
                     <div className="flex items-center justify-between gap-3">
-                      <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[9.5px] font-medium tracking-[0.18em] text-dim uppercase">
+                      <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[10.5px] font-medium tracking-[0.17em] text-dim uppercase lg:text-[11px]">
                         <span className="tabular-nums text-ink/80">{project.index}</span>
                         <span aria-hidden="true" className="h-px w-5 bg-gold/40" />
                         {project.category}
                       </p>
-                      <span className="text-[8.5px] tracking-[0.18em] text-dim/80 uppercase">Concept 0{index + 1}</span>
+                      <span className="text-[9.5px] tracking-[0.16em] text-dim/80 uppercase">Concept 0{index + 1}</span>
                     </div>
                   </div>
 
                   <div className="mt-4 flex items-start justify-between gap-6">
                     <div>
-                      <h3 className="font-display text-[clamp(1.65rem,2.9vw,2.4rem)] leading-[1.05] font-light tracking-[-0.01em] text-ink">
+                      <h3 className="font-display text-[clamp(1.75rem,3vw,2.45rem)] leading-[1.05] font-light tracking-[-0.01em] text-ink">
                         {project.title}
                       </h3>
-                      <p className="mt-2.5 max-w-[46ch] text-[13px] leading-[1.85] font-light text-muted">
+                      <p className="mt-2.5 max-w-[46ch] text-[14.5px] leading-[1.8] font-light text-muted lg:text-[15px]">
                         {project.description}
                       </p>
                     </div>
@@ -247,7 +247,7 @@ export function Work() {
                     </button>
                   </div>
 
-                  <div className="mt-3.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[9.5px] font-medium tracking-[0.14em] uppercase sm:mt-4 sm:text-[9px]">
+                  <div className="mt-3.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[10.5px] font-medium tracking-[0.14em] uppercase sm:mt-4 sm:text-[10.5px]">
                     <span className="text-muted">{project.service}</span>
                     <a
                       href="#contact"
@@ -265,11 +265,11 @@ export function Work() {
         </div>
 
         <div className="mt-14 flex flex-col items-start justify-between gap-5 border-t border-line pt-8 sm:flex-row sm:items-center">
-          <p className="max-w-[46ch] text-[12px] leading-[1.75] text-muted">
+          <p className="max-w-[46ch] text-[13.5px] leading-[1.75] text-muted lg:text-[14px]">
             Every project is designed from first principles.{" "}
             <span className="text-soft">Your business deserves the same attention.</span>
           </p>
-          <ActionLink href="#contact" variant="primary">
+          <ActionLink href="#contact" variant="primary" className="w-full min-[441px]:w-auto">
             Start your project
           </ActionLink>
         </div>
@@ -295,16 +295,16 @@ export function Work() {
             aria-modal="true"
             aria-labelledby="project-preview-title"
             data-dialog-panel
-            className="relative z-10 my-auto w-full max-w-[1000px] overflow-hidden rounded-[4px] border border-line bg-[#0B0C0F] shadow-[0_40px_100px_-30px_rgba(0,0,0,0.9)]"
+            className="relative z-10 my-auto flex max-h-[calc(100dvh-1.5rem)] w-full max-w-[1000px] flex-col overflow-hidden rounded-[4px] border border-line bg-[#0B0C0F] shadow-[0_40px_100px_-30px_rgba(0,0,0,0.9)] sm:max-h-[calc(100dvh-3rem)]"
           >
-            <div className="flex items-center justify-between gap-4 border-b border-line px-5 py-4 sm:px-7">
+            <div className="flex shrink-0 items-center justify-between gap-4 border-b border-line px-4 py-3.5 sm:px-7 sm:py-4">
               <div data-dialog-rise>
-                <p className="text-[8.5px] font-medium tracking-[0.18em] text-muted uppercase">
+                <p className="text-[10px] font-medium tracking-[0.18em] text-muted uppercase">
                   {active.category} <span className="mx-2 text-silver">/</span> Conceptual study
                 </p>
                 <h3
                   id="project-preview-title"
-                  className="mt-1 font-display text-lg font-semibold tracking-[-0.03em] text-ink sm:text-xl"
+                  className="mt-1 font-display text-xl font-semibold tracking-[-0.03em] text-ink sm:text-2xl"
                 >
                   {active.title}
                 </h3>
@@ -313,26 +313,26 @@ export function Work() {
                 type="button"
                 data-close-preview
                 onClick={closeProject}
-                className="grid size-9 shrink-0 place-items-center rounded-full border border-line bg-transparent text-ink transition-colors hover:border-gold/60 hover:text-gold-bright"
+                className="grid size-11 shrink-0 place-items-center rounded-full border border-line bg-transparent text-ink transition-colors hover:border-gold/60 hover:text-gold-bright sm:size-10"
                 aria-label="Close project preview"
               >
                 <X className="size-4" aria-hidden="true" />
               </button>
             </div>
 
-            <div className="max-h-[calc(100dvh-180px)] overflow-y-auto">
+            <div className="min-h-0 flex-1 overflow-y-auto">
               <div className={cn("p-3.5 sm:p-6", active.stage)}>
                 <div data-dialog-rise className="rounded-[3px] bg-black/15 p-1 sm:p-2">
                   <active.Visual />
                 </div>
               </div>
-              <div className="grid gap-6 px-5 py-6 sm:grid-cols-12 sm:px-7 sm:py-7">
+              <div className="grid gap-6 px-4 py-5 sm:grid-cols-12 sm:px-7 sm:py-7">
                 <div className="sm:col-span-7" data-dialog-rise>
-                  <h4 className="text-[9px] font-medium tracking-[0.18em] text-muted uppercase">The thinking</h4>
-                  <p className="mt-3 text-[13px] leading-[1.85] font-light text-soft/80">{active.detail}</p>
+                  <h4 className="text-[10px] font-medium tracking-[0.18em] text-muted uppercase">The thinking</h4>
+                  <p className="mt-3 text-[14.5px] leading-[1.8] font-light text-soft/85 sm:text-[15px]">{active.detail}</p>
                 </div>
                 <div className="sm:col-span-5 sm:border-l sm:border-line sm:pl-6" data-dialog-rise>
-                  <dl className="grid gap-4 text-[11px]">
+                  <dl className="grid gap-4 text-[12.5px]">
                     <div className="flex items-start justify-between gap-4 border-b border-line pb-3">
                       <dt className="text-muted">Discipline</dt>
                       <dd className="text-right font-medium text-ink">{active.service}</dd>
@@ -352,7 +352,7 @@ export function Work() {
                       requestService(active.formValue);
                       closeProject();
                     }}
-                    className="mt-5 inline-flex items-center gap-2 text-[10px] font-medium tracking-[0.16em] text-gold uppercase transition-colors hover:text-gold-bright"
+                    className="mt-5 inline-flex min-h-11 items-center gap-2 text-[11px] font-medium tracking-[0.16em] text-gold uppercase transition-colors hover:text-gold-bright sm:min-h-0"
                   >
                     Discuss a project like this
                     <ArrowUpRight className="size-3.5" aria-hidden="true" />

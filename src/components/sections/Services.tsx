@@ -76,7 +76,7 @@ export function Services() {
           title={"Digital Solutions.\nBeautifully Engineered."}
           description="From powerful websites to intelligent applications, we create digital experiences around your business goals."
           aside={
-            <div className="mt-7 flex items-center gap-3 text-[9px] font-medium tracking-[0.22em] text-dim uppercase lg:mt-8">
+            <div className="mt-7 flex items-center gap-3 text-[10px] font-medium tracking-[0.2em] text-dim uppercase lg:mt-8 lg:text-[10.5px]">
               <span aria-hidden="true" className="h-px w-7 bg-gold/40" />
               Four disciplines, one studio
             </div>
@@ -115,39 +115,39 @@ export function Services() {
                       className="relative grid grid-cols-1 gap-x-6 gap-y-5 px-1 py-7 [transform-style:preserve-3d] sm:gap-y-6 sm:py-9 lg:grid-cols-12 lg:items-center lg:gap-7 lg:py-10 lg:px-2"
                     >
                     <div className="flex items-center justify-between lg:col-span-1 lg:block" data-tilt-depth="depth">
-                      <span className="text-[11px] font-medium tracking-[0.16em] text-dim tabular-nums transition-colors duration-500 group-hover:text-ink">
+                      <span className="text-[12px] font-medium tracking-[0.16em] text-dim tabular-nums transition-colors duration-500 group-hover:text-ink">
                         {service.number}
                       </span>
                     </div>
 
                     <div className="lg:col-span-4">
-                      <span className="inline-flex items-center gap-2.5 text-[9.5px] font-medium tracking-[0.2em] text-soft/55 uppercase">
+                      <span className="inline-flex items-center gap-2.5 text-[10.5px] font-medium tracking-[0.18em] text-soft/60 uppercase lg:text-[10.5px]">
                         <span data-tilt-depth="icon" className="grid size-7 place-items-center rounded-full border border-gold/25 bg-transparent text-gold transition-colors duration-400 group-hover:border-gold/60 group-hover:bg-gold group-hover:text-[#0A0B0D]">
                           <Icon className="size-3.5" strokeWidth={1.5} aria-hidden={true} />
                         </span>
                         {service.discipline.split(" · ")[0]}
                       </span>
-                      <h3 data-tilt-depth="heading" className="mt-4 font-display text-[clamp(1.7rem,3vw,2.3rem)] leading-[1.05] font-light tracking-[-0.015em] text-ink transition-colors duration-400 group-hover:text-gold-bright">
+                      <h3 data-tilt-depth="heading" className="mt-4 font-display text-[clamp(1.85rem,3vw,2.35rem)] leading-[1.05] font-light tracking-[-0.015em] text-ink transition-colors duration-400 group-hover:text-gold-bright">
                         {service.title}
                       </h3>
-                      <p className="mt-3 hidden items-center gap-2 text-[9.5px] tracking-[0.18em] text-dim uppercase transition-colors group-hover:text-gold/90 lg:flex">
+                      <p className="mt-3 hidden items-center gap-2 text-[10.5px] tracking-[0.18em] text-dim uppercase transition-colors group-hover:text-gold/90 lg:flex">
                         Start a conversation
                         <ArrowUpRight className="size-3 transition-transform duration-400 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-gold" />
                       </p>
                     </div>
 
                     <div className="lg:col-span-3 lg:pr-2">
-                      <p className="max-w-[36ch] text-[13px] leading-[1.85] font-light text-muted">
+                      <p className="max-w-[38ch] text-[14.5px] leading-[1.8] font-light text-muted lg:text-[15px]">
                         {service.description}
                       </p>
-                      <p className="mt-3.5 text-[8.5px] font-medium tracking-[0.2em] text-dim/75 uppercase">
+                      <p className="mt-3.5 text-[10px] font-medium tracking-[0.18em] text-dim/80 uppercase">
                         {service.discipline}
                       </p>
                     </div>
 
                     <div className="lg:col-span-3" data-tilt-depth="visual">
                       <ServiceVisualFrame index={index} />
-                      <span className="mt-3 flex min-h-11 items-center justify-between gap-3 rounded-[3px] border border-line bg-[#121519] px-3.5 text-[10px] font-medium tracking-[0.16em] text-soft uppercase transition-colors group-hover:border-gold/40 group-hover:text-gold-bright lg:hidden">
+                      <span className="mt-3 flex min-h-11 items-center justify-between gap-3 rounded-[3px] border border-line bg-[#121519] px-3.5 text-[11px] font-medium tracking-[0.15em] text-soft uppercase transition-colors group-hover:border-gold/40 group-hover:text-gold-bright lg:hidden">
                         Discuss this service
                         <ArrowUpRight className="size-3.5 text-gold transition-transform duration-400 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
                       </span>
@@ -170,11 +170,11 @@ export function Services() {
         </div>
 
         <div className="mt-9 flex flex-col items-start justify-between gap-5 sm:flex-row sm:items-center">
-          <p className="text-[11px] leading-[1.7] text-muted sm:text-[12px]">
+          <p className="text-[13.5px] leading-[1.7] text-muted sm:text-[14px]">
             Not sure what your business needs?{" "}
             <span className="text-soft">We&rsquo;ll help you choose the right approach.</span>
           </p>
-          <ActionLink href="#contact" variant="secondary">
+          <ActionLink href="#contact" variant="secondary" className="w-full min-[441px]:w-auto">
             Talk through your idea
           </ActionLink>
         </div>

@@ -54,7 +54,7 @@ export function Footer() {
             </div>
             <p
               data-reveal
-              className="mt-6 max-w-[30ch] font-display text-[clamp(1.5rem,2.4vw,1.95rem)] leading-[1.35] font-light tracking-[-0.01em] text-ink sm:mt-7 sm:max-w-[32ch]"
+              className="mt-6 max-w-[30ch] font-display text-[clamp(1.6rem,2.4vw,2rem)] leading-[1.35] font-light tracking-[-0.01em] text-ink sm:mt-7 sm:max-w-[32ch]"
             >
               A premium digital studio creating exceptional websites, applications and digital experiences.
             </p>
@@ -63,14 +63,14 @@ export function Footer() {
                 href={CONTACT.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex min-h-10 items-center gap-2 rounded-full border border-ink/15 px-3.5 py-2 text-[9px] font-medium tracking-[0.16em] text-soft/75 uppercase transition-colors hover:border-gold/50 hover:text-gold-bright"
+                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-ink/15 px-4 py-2 text-[10px] font-medium tracking-[0.15em] text-soft/75 uppercase transition-colors hover:border-gold/50 hover:text-gold-bright sm:min-h-10 sm:px-3.5 sm:text-[9.5px]"
               >
                 <MessageCircle className="size-3.5" aria-hidden="true" />
                 WhatsApp
               </a>
               <a
                 href={CONTACT.phoneHref}
-                className="inline-flex min-h-10 items-center gap-2 rounded-full border border-ink/15 px-3.5 py-2 text-[9px] font-medium tracking-[0.16em] text-soft/75 uppercase transition-colors hover:border-gold/50 hover:text-gold-bright"
+                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-ink/15 px-4 py-2 text-[10px] font-medium tracking-[0.15em] text-soft/75 uppercase transition-colors hover:border-gold/50 hover:text-gold-bright sm:min-h-10 sm:px-3.5 sm:text-[9.5px]"
               >
                 <Phone className="size-3.5" aria-hidden="true" />
                 Call
@@ -79,13 +79,13 @@ export function Footer() {
           </div>
 
           <nav aria-label="Footer navigation" className="lg:col-span-2 lg:pl-4" data-reveal>
-            <h3 className="text-[8.5px] font-medium tracking-[0.24em] text-dim uppercase">Navigate</h3>
+            <h3 className="text-[10px] font-medium tracking-[0.22em] text-dim uppercase sm:text-[9.5px]">Navigate</h3>
             <ul className="mt-4 flex flex-col gap-2.5">
               {NAV_LINKS.map((link) => (
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="link-line inline-flex min-h-11 items-center text-[13px] font-light text-muted transition-colors hover:text-gold-bright sm:min-h-0 sm:text-[12px]"
+                    className="link-line inline-flex min-h-11 items-center text-[14px] font-light text-muted transition-colors hover:text-gold-bright sm:min-h-0 sm:text-[13.5px]"
                   >
                     {link.label}
                   </a>
@@ -95,14 +95,14 @@ export function Footer() {
           </nav>
 
           <nav aria-label="Services" className="lg:col-span-2" data-reveal>
-            <h3 className="text-[8.5px] font-medium tracking-[0.24em] text-dim uppercase">Services</h3>
+            <h3 className="text-[10px] font-medium tracking-[0.22em] text-dim uppercase sm:text-[9.5px]">Services</h3>
             <ul className="mt-4 flex flex-col gap-2.5">
               {SERVICE_LINKS.map((link) => (
                 <li key={link.value}>
                   <a
                     href="#contact"
                     onClick={() => requestService(link.value)}
-                    className="link-line inline-flex min-h-11 items-center text-[13px] font-light text-muted transition-colors hover:text-gold-bright sm:min-h-0 sm:text-[12px]"
+                    className="link-line inline-flex min-h-11 items-center text-[14px] font-light text-muted transition-colors hover:text-gold-bright sm:min-h-0 sm:text-[13.5px]"
                   >
                     {link.label}
                   </a>
@@ -112,8 +112,8 @@ export function Footer() {
           </nav>
 
           <div className="lg:col-span-3 lg:pl-4" data-reveal>
-            <h3 className="text-[8.5px] font-medium tracking-[0.24em] text-dim uppercase">Studio</h3>
-            <address className="mt-4 flex flex-col gap-2.5 text-[12px] leading-[1.75] font-light text-muted not-italic">
+            <h3 className="text-[10px] font-medium tracking-[0.22em] text-dim uppercase sm:text-[9.5px]">Studio</h3>
+            <address className="mt-4 flex flex-col gap-2.5 text-[13.5px] leading-[1.75] font-light text-muted not-italic sm:text-[13px]">
               <a
                 href={CONTACT.mapsHref}
                 target="_blank"
@@ -140,7 +140,7 @@ export function Footer() {
               href={CONTACT.mapsHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-3 inline-flex min-h-10 items-center gap-1.5 text-[8.5px] font-medium tracking-[0.2em] text-dim uppercase transition-colors hover:text-gold-bright sm:mt-4"
+              className="mt-3 inline-flex min-h-11 items-center gap-1.5 text-[10px] font-medium tracking-[0.18em] text-dim uppercase transition-colors hover:text-gold-bright sm:mt-4 sm:min-h-10 sm:text-[9.5px]"
             >
               New Delhi, India
               <ArrowUpRight className="size-3" aria-hidden="true" />
@@ -151,14 +151,14 @@ export function Footer() {
         {/* Oversized signature */}
         <div className="relative border-b border-line py-10 sm:py-12 lg:py-14">
           <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-            <p className="flex items-center gap-2.5 text-[8px] font-medium tracking-[0.24em] text-dim uppercase">
+            <p className="flex items-center gap-2.5 text-[9.5px] font-medium tracking-[0.22em] text-dim uppercase">
               <span aria-hidden="true" className="h-px w-6 bg-gold/45" />
               Digital studio · New Delhi
             </p>
             <div className="flex items-center gap-4 sm:gap-6">
               <a
                 href="#contact"
-                className="group inline-flex items-center gap-2.5 text-[9px] font-medium tracking-[0.16em] text-soft/65 uppercase transition-colors hover:text-gold-bright sm:text-[9.5px]"
+                className="group inline-flex min-h-11 items-center gap-2.5 text-[10.5px] font-medium tracking-[0.15em] text-soft/65 uppercase transition-colors hover:text-gold-bright sm:min-h-0 sm:text-[10px]"
               >
                 Start a project
                 <span className="grid size-8 place-items-center rounded-full border border-ink/20 transition-colors group-hover:border-gold group-hover:bg-gold group-hover:text-[#08090B]">
@@ -167,7 +167,7 @@ export function Footer() {
               </a>
               <a
                 href="#home"
-                className="group inline-flex items-center gap-2 text-[9px] tracking-[0.16em] text-dim uppercase transition-colors hover:text-gold-bright"
+                className="group inline-flex min-h-11 items-center gap-2 text-[10.5px] tracking-[0.15em] text-dim uppercase transition-colors hover:text-gold-bright sm:min-h-0 sm:text-[10px]"
               >
                 Top
                 <ArrowUp className="size-3 transition-transform duration-400 group-hover:-translate-y-0.5" />
@@ -191,16 +191,16 @@ export function Footer() {
           </div>
 
           <div className="mt-4 flex flex-col justify-between gap-2 border-t border-line pt-3 sm:flex-row sm:items-center">
-            <p className="text-[8px] font-medium tracking-[0.34em] text-soft/70 uppercase sm:text-[9px] sm:tracking-[0.44em]">
+            <p className="text-[9.5px] font-medium tracking-[0.3em] text-soft/70 uppercase sm:text-[9.5px] sm:tracking-[0.42em]">
               Software Development
             </p>
-            <p className="text-[8px] tracking-[0.2em] text-dim uppercase">
+            <p className="text-[9.5px] tracking-[0.18em] text-dim uppercase">
               Design · Engineering · Digital products
             </p>
           </div>
         </div>
 
-        <div className="flex flex-col gap-3 pt-6 pb-20 text-[10px] text-dim sm:flex-row sm:items-center sm:justify-between sm:pb-6 sm:text-[9.5px]">
+        <div className="flex flex-col gap-3 pt-6 pb-24 text-[11.5px] text-dim sm:flex-row sm:items-center sm:justify-between sm:pr-16 sm:pb-6 sm:text-[11px] xl:pr-0">
           <p>© {new Date().getFullYear()} Lush Software Development. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <p>Selected work shown as concept studies.</p>

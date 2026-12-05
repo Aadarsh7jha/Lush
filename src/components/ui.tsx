@@ -69,7 +69,7 @@ function ActionInner({ children, variant }: { children: ReactNode; variant: Vari
 }
 
 const actionBase =
-  "group inline-flex items-center justify-between gap-5 rounded-full py-[7px] pr-[7px] pl-5 text-[12px] font-medium leading-none tracking-[0.02em] transition-all duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] active:translate-y-px sm:text-[12.5px]";
+  "group inline-flex max-[440px]:w-full items-center justify-between gap-5 rounded-full py-[8px] pr-[8px] pl-5 text-[13.5px] font-medium leading-none tracking-[0.02em] transition-all duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] active:translate-y-px sm:py-[7px] sm:pr-[7px] sm:text-[13px]";
 
 export function ActionLink({
   variant = "primary",
@@ -129,7 +129,7 @@ export function SectionHeading({
         <div
           data-reveal
           className={cn(
-            "flex items-center gap-3.5 text-[9.5px] font-medium tracking-[0.24em] uppercase",
+            "flex items-center gap-3.5 text-[11px] font-medium tracking-[0.22em] uppercase sm:text-[10.5px] lg:text-[11px]",
             dark ? "text-ink/55" : "text-dim",
           )}
         >
@@ -142,7 +142,7 @@ export function SectionHeading({
           id={id}
           data-reveal-lines
           className={cn(
-            "mt-5 font-display text-[clamp(2.35rem,5.2vw,4.6rem)] leading-[0.95] font-light tracking-[-0.025em] text-balance lg:mt-7",
+            "mt-5 font-display text-[clamp(2.5rem,5.4vw,4.6rem)] leading-[0.95] font-light tracking-[-0.025em] text-balance lg:mt-7",
             dark ? "text-ink" : "text-ink",
           )}
         >
@@ -161,7 +161,7 @@ export function SectionHeading({
           <p
             data-reveal
             className={cn(
-              "max-w-[36ch] text-[13px] leading-[1.8] font-light sm:text-[13.5px]",
+              "max-w-[36ch] text-[14.5px] leading-[1.8] font-light sm:text-[15px] lg:text-[15.5px]",
               dark ? "text-ink/60" : "text-muted",
             )}
           >
